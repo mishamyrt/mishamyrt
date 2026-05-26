@@ -18,8 +18,9 @@ Developer experience:
 Daemons:
 
 - [Gamacros](https://github.com/mishamyrt/gamacros): Service that turns your gamepad into macropad
-- [RunOn](https://github.com/mishamyrt/runon): macOS system events handler.
+- [RunOn](https://github.com/mishamyrt/runon): macOS system events handler
 - [Lockdock](https://github.com/mishamyrt/lockdock): Dock position locker
+- [lidoff](https://github.com/mishamyrt/lidoff): Caffienate and turn off MacBook screen in a half-closed position
 - [nanomiddleclick](https://github.com/mishamyrt/nanomiddleclick): Lightweight daemon for middle-click emulation
 
 Apps:
